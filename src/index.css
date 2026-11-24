@@ -1,0 +1,46 @@
+:root {
+  --bg: #f6f8fa;
+  --card: #ffffff;
+  --ink: #1b1f24;
+  --ink-2: #4a5463;
+  --ink-3: #7a8594;
+  --line: #e3e8ef;
+  --accent: #1864ab;
+  --error: #c92a2a;
+  --error-bg: #fff5f5;
+  color-scheme: light;
+}
+[data-theme='dark'] {
+  --bg: #15191e;
+  --card: #1e242b;
+  --ink: #eef1f4;
+  --ink-2: #aeb7c2;
+  --ink-3: #7f8a96;
+  --line: #2f3740;
+  --accent: #74c0fc;
+  --error: #ff8787;
+  --error-bg: #2a1d1f;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.button {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+}
+.button--primary { background: #c43c0f; border-color: #c43c0f; color: #fff; }
+.button:disabled { opacity: 0.6; cursor: not-allowed; }

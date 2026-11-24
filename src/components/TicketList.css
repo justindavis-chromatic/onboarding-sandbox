@@ -1,0 +1,10 @@
+.ticket-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.list-state {
+  padding: 24px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  text-align: center;
+  color: var(--ink-2);
+}
+.list-state--error { border-color: #ffa8a8; background: var(--error-bg); color: var(--error); }
+.list-state--error p { margin: 0 0 10px; }

@@ -1,0 +1,14 @@
+.ticket {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.ticket__main { flex: 1; min-width: 0; }
+.ticket__title { margin: 0; font-size: 15px; }
+.ticket__meta { margin: 2px 0 0; font-size: 13px; color: var(--ink-2); }
+.ticket--resolved .ticket__title { text-decoration: line-through; color: var(--ink-2); }
+.ticket--in_progress .ticket__status { color: var(--accent); font-weight: 700; }

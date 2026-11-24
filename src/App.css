@@ -1,0 +1,8 @@
+.app { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+.app__header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.app__header h1 { margin: 0; font-size: 24px; }
+.app__sub { margin: 2px 0 0; color: var(--ink-2); font-size: 14px; }
+.app__grid { display: grid; grid-template-columns: 1fr 300px; gap: 16px; align-items: start; }
+@media (max-width: 720px) {
+  .app__grid { grid-template-columns: 1fr; }
+}
