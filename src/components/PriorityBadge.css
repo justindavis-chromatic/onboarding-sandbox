@@ -9,3 +9,4 @@
 .badge--medium { background: #e7f5ff; color: #1864ab; }
 .badge--high { background: #fff4e6; color: #a5490b; }
 .badge--urgent { background: #c92a2a; color: #ffffff; }
+.badge { border-radius: 4px; text-transform: uppercase; letter-spacing: 0.04em; }

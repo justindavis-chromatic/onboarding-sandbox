@@ -15,6 +15,11 @@ export const Primary: Story = {
     },
 };
 
+export const Dark: Story = {
+    args: { icon: 'i', 'aria-label': 'Resolve ticket', onClick: fn() },
+    globals: { theme: 'dark' },
+};
+
 export const KeyboardAccessible: Story = {
     args: { icon: 'i', 'aria-label': 'Resolve ticket', onClick: fn() },
     play: async ({ args, canvas, userEvent }) => {

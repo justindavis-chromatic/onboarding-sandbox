@@ -8,7 +8,10 @@
   border-radius: 10px;
 }
 .ticket__main { flex: 1; min-width: 0; }
-.ticket__title { margin: 0; font-size: 15px; }
+.ticket__title { margin: 0; font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
 .ticket__meta { margin: 2px 0 0; font-size: 13px; color: var(--ink-2); }
 .ticket--resolved .ticket__title { text-decoration: line-through; color: var(--ink-2); }
 .ticket--in_progress .ticket__status { color: var(--accent); font-weight: 700; }
+.ticket { border-left: 4px solid var(--line); transition: box-shadow 0.15s; }
+.ticket:hover { box-shadow: 0 2px 8px rgb(0 0 0 / 0.08); }
+.ticket--in_progress { border-left-color: var(--accent); }
