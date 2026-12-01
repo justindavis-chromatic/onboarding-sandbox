@@ -1,13 +1,8 @@
-import type { Status, Ticket } from '../types'
+import type { Ticket } from '../types'
 import { IconButton } from './IconButton'
 import { PriorityBadge } from './PriorityBadge'
+import { StatusBadge } from './StatusBadge'
 import './TicketCard.css'
-
-const STATUS_LABELS: Record<Status, string> = {
-  open: 'Open',
-  in_progress: 'In progress',
-  resolved: 'Resolved',
-}
 
 export interface TicketCardProps {
   ticket: Ticket
@@ -25,9 +20,10 @@ export function TicketCard({ ticket, onResolve }: TicketCardProps) {
       <div className="ticket__main">
         <h3 className="ticket__title">{ticket.title}</h3>
         <p className="ticket__meta">
-          {ticket.customer} · {created} · <span className="ticket__status">{STATUS_LABELS[ticket.status]}</span>
+          {ticket.customer} · {created}
         </p>
       </div>
+      <StatusBadge status={ticket.status} />
       <PriorityBadge priority={ticket.priority} />
       {ticket.status !== 'resolved' && (
         <IconButton

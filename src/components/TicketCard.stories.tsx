@@ -23,8 +23,9 @@ type Story = StoryObj<typeof meta>;
 
 export const Open: Story = {
   play: async ({ canvas, userEvent, args }) => {
-    // createdAt is formatted in UTC and the status key is mapped to a label.
-    await expect(canvas.getByText(/Acme Corp/)).toHaveTextContent('Acme Corp · Nov 12 · Open');
+    // createdAt is formatted in UTC; status is shown as a StatusBadge.
+    await expect(canvas.getByText(/Acme Corp/)).toHaveTextContent('Acme Corp · Nov 12');
+    await expect(canvas.getByText('Open')).toBeInTheDocument();
     await userEvent.click(canvas.getByRole('button'));
     await expect(args.onResolve).toHaveBeenCalledWith('T-1042');
   },
