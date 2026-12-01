@@ -1,10 +1,15 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, fn } from 'storybook/test';
+import { allModes } from '../../.storybook/modes';
 import { TicketCard } from './TicketCard';
 
 const meta = {
   component: TicketCard,
   tags: ['ai-generated'],
+  parameters: {
+    // Snapshot every TicketCard story in both themes.
+    chromatic: { modes: { light: allModes.light, dark: allModes.dark } },
+  },
   args: {
     ticket: {
       id: 'T-1042',
