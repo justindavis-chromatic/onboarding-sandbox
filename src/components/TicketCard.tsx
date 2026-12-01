@@ -36,6 +36,7 @@ export function TicketCard({ ticket, onResolve }: TicketCardProps) {
               <path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" strokeWidth="2" />
             </svg>
           }
+          aria-label={`Resolve ${ticket.id}`}
           onClick={() => onResolve?.(ticket.id)}
         />
       )}
