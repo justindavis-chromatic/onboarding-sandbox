@@ -1,0 +1,12 @@
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.status__dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.status--open .status__dot { background: #2f9e44; }
+.status--in_progress { color: var(--accent); }
+.status--resolved .status__dot { background: var(--ink-3); }
