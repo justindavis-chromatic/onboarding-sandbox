@@ -5,6 +5,9 @@
   font-size: 12px;
   font-weight: 600;
   color: var(--ink-2);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 12%, transparent);
 }
 .status__dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
 .status--open .status__dot { background: #2f9e44; }
