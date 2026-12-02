@@ -34,7 +34,9 @@ export const FlakyDemo: Story = {
   args: { status: 'open' },
   play: async ({ canvas }) => {
     await expect(canvas.getByText('Open')).toBeInTheDocument();
-    const roll = Math.random();
+    // TEMPORARY: always fails so the quarantine flow can be tried in Chromatic.
+    // Restore the random roll afterwards: const roll = Math.random(); ...
+    const roll = 0;
     await expect(roll, `Intentional flake (rolled ${roll.toFixed(2)})`).toBeGreaterThanOrEqual(0.5);
   },
 };
