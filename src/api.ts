@@ -5,12 +5,14 @@ import type { NewTicket, Ticket } from './types'
 // requests (see H3: Mock network requests with MSW).
 export const API_URL: string = import.meta.env.VITE_API_URL ?? 'http://localhost:4010'
 
+/** Load every ticket from the API. Throws if the response is not OK. */
 export async function fetchTickets(): Promise<Ticket[]> {
   const res = await fetch(`${API_URL}/tickets`)
   if (!res.ok) throw new Error(`Failed to load tickets (${res.status})`)
   return res.json()
 }
 
+/** Create a ticket and return it as the API saved it. Throws if the response is not OK. */
 export async function createTicket(ticket: NewTicket): Promise<Ticket> {
   const res = await fetch(`${API_URL}/tickets`, {
     method: 'POST',
