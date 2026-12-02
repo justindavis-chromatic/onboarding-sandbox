@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "storybook": {
+    "my-mcp-server": {
       "url": "http://localhost:6006/mcp",
       "type": "http"
     }
