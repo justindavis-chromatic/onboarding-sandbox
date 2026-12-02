@@ -21,3 +21,19 @@ export const InProgress: Story = {
 };
 
 export const Resolved: Story = { args: { status: 'resolved' } };
+
+/**
+ * Intentionally flaky: for trying out Chromatic's quarantine feature.
+ * The badge renders the same every time, but the play function fails on about
+ * half of all runs, so Chromatic reports an intermittent interaction test
+ * failure (a capture error). Delete this story once you are done testing.
+ * https://www.chromatic.com/docs/quarantine-tests/
+ */
+export const FlakyDemo: Story = {
+  args: { status: 'open' },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText('Open')).toBeInTheDocument();
+    const roll = Math.random();
+    await expect(roll, `Intentional flake (rolled ${roll.toFixed(2)})`).toBeGreaterThanOrEqual(0.5);
+  },
+};
