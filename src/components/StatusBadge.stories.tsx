@@ -28,7 +28,7 @@ export const Resolved: Story = { args: { status: 'resolved' } };
  * half of all runs, so Chromatic reports an intermittent interaction test
  * failure (a capture error). Delete this story once you are done testing.
  * https://www.chromatic.com/docs/quarantine-tests/
- * Chromatic attempt 5: pushed to re-run this story until it flakes.
+ * Chromatic attempt 6: pushed to re-run this story until it flakes.
  */
 export const FlakyDemo: Story = {
   args: { status: 'open' },
