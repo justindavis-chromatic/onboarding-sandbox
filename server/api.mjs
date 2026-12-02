@@ -7,6 +7,8 @@ const PORT = Number(process.env.API_PORT ?? 4010)
 const tickets = JSON.parse(readFileSync(new URL('./tickets.json', import.meta.url), 'utf8'))
 let next = 1043
 
+// Send a JSON response with permissive CORS headers. An undefined body sends an
+// empty response (used for 204 preflight replies).
 function send(res, status, body) {
   res.writeHead(status, {
     'Content-Type': 'application/json',
